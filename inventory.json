@@ -1,32 +1,10 @@
 {
   "dealership": "Laird Wheaton Gm",
-  "generated_at": "2026-11-18T21:34:04",
-  "vehicle_count": 147,
+  "generated_at": "2026-12-10T03:56:53",
+  "vehicle_count": 157,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2014 Ford Escape Titanium | 2.0L EcoBoost | 4WD, Heated, Leather",
-      "vin": "1FMCU9J92EUB50870",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/c0976da2a4ca.html",
-      "year": 2014,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 11998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2017 Chevrolet Sonic LT Hatchback | 1.4L Turbo + Heated Seats + Low KM",
-      "vin": "1G1JD6SB4H4168375",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/099f018445ab.html",
-      "year": 2017,
-      "make": "Chevrolet",
-      "model": "Sonic",
-      "condition": "used",
-      "price": 12998.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "2018 Chevrolet Colorado Z71 4X4 | Duramax Diesel + Off-Road Capability",
       "vin": "1GCPTDE17J1229155",
@@ -35,7 +13,18 @@
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "used",
-      "price": 24998.0,
+      "price": 31998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2018 Chevrolet Silverado 1500 LTZ",
+      "vin": "3GCUKSEC8JG504190",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/acf827057bdb.html",
+      "year": 2018,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "used",
+      "price": 32998.0,
       "price_currency": "CAD"
     },
     {
@@ -50,6 +39,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2019 Mazda CX-5 GT AWD | Low KM + Leather + Premium Luxury",
+      "vin": "JM3KFBDM3K0614132",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/dff2200eb8b8.html",
+      "year": 2019,
+      "make": "Mazda",
+      "model": "CX-5",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Chevrolet Colorado ZR2 4X4 | 3.6L V6 + Off-Road Performance",
       "vin": "1GCGTEEN0L1214752",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/f03ae72171ef.html",
@@ -61,25 +61,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 GMC Sierra 3500HD Denali | Duramax Diesel | 4WD | 910 LB-FT Torque",
-      "vin": "1GT49WEY5MF168633",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/bdc1fae263a3.html",
-      "year": 2021,
+      "name": "2020 GMC Sierra 1500 SLT 4X4 | 6.2L V8 + Premium Leather",
+      "vin": "1GTU9DEL0LZ197317",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/644d2db52941.html",
+      "year": 2020,
       "make": "GMC",
-      "model": "Sierra 3500HD",
+      "model": "Sierra 1500",
       "condition": "used",
-      "price": 71598.0,
+      "price": 39498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Sorento SX AWD | Turbocharged, Pano Roof, 3 Row Seating",
-      "vin": "5XYRKDLF0MG024811",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/eb0ab1697083.html",
+      "name": "2021 Chevrolet Blazer RS AWD | 308 HP V6 + Sporty Luxury",
+      "vin": "3GNKBKRS8MS556579",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/ee3b4f1a2bea.html",
       "year": 2021,
-      "make": "Kia",
-      "model": "Sorento",
+      "make": "Chevrolet",
+      "model": "Blazer",
       "condition": "used",
-      "price": 26398.0,
+      "price": 25498.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Ford Escape SE AWS | EcoBoost + Heated Seats + Low KM",
+      "vin": "1FMCU9G60MUA60516",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/fb3f207f6a5d.html",
+      "year": 2021,
+      "make": "Ford",
+      "model": "Escape",
+      "condition": "used",
+      "price": 22398.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 GMC Sierra 1500 SLT 4X4 | Duramax Diesel + Premium Leather",
+      "vin": "1GTU9DET8MZ322212",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/ddd7c18119dc.html",
+      "year": 2021,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "used",
+      "price": 39998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2021 Jeep Wrangler Altitude",
+      "vin": "1C4HJXEN1MW556205",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/ec41395aa394.html",
+      "year": 2021,
+      "make": "Jeep",
+      "model": "Wrangler",
+      "condition": "used",
+      "price": 32998.0,
       "price_currency": "CAD"
     },
     {
@@ -99,8 +132,17 @@
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "used",
-      "price": 47998.0,
+      "price": 46888.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Chevrolet Bolt EUV LT",
+      "vin": "1G1FY6S02N4131345",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/766adcfdbcd3.html",
+      "year": 2022,
+      "make": "Chevrolet",
+      "model": "Bolt EUV",
+      "condition": "used"
     },
     {
       "name": "2022 Chevrolet Silverado 1500 LTD RST 4X4 | 5.3L V8 + Crew Cab Comfort",
@@ -111,6 +153,28 @@
       "model": "Silverado 1500",
       "condition": "used",
       "price": 40998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 Ford F-150 XL | 3.5L ECOBOOST | TURBO POWER + 4X4 CAPABILITY",
+      "vin": "1FTFW1E87NKE35882",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/f997bc96d82a.html",
+      "year": 2022,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 38998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2022 GMC Sierra 3500HD AT4",
+      "vin": "1GT49VEYXNF148020",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/deeecc97722d.html",
+      "year": 2022,
+      "make": "GMC",
+      "model": "Sierra 3500HD",
+      "condition": "used",
+      "price": 70998.0,
       "price_currency": "CAD"
     },
     {
@@ -125,15 +189,33 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Cadillac XT5 Premium Luxury AWD | V6 + Leather + Panoramic Roof",
-      "vin": "1GYKNFRS6PZ204514",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/d8d2aa4a74c3.html",
+      "name": "2023 Cadillac XT4 Sport",
+      "vin": "1GYFZFR44PF110673",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/182e7a2c1878.html",
       "year": 2023,
       "make": "Cadillac",
-      "model": "XT5",
+      "model": "XT4",
+      "condition": "used"
+    },
+    {
+      "name": "2023 Chevrolet Trailblazer LT AWD | ONLY 22,883 KM + TURBO POWER",
+      "vin": "KL79MRSL4PB169537",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/7a8248ead04d.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
       "condition": "used",
-      "price": 40998.0,
+      "price": 22888.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Chevrolet Trailblazer LS",
+      "vin": "KL79MMS24PB180533",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/23125e9a0d7b.html",
+      "year": 2023,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "used"
     },
     {
       "name": "2023 GMC Sierra 3500HD Denali 4X4 | 6.6L Diesel | Heavy Duty Luxury",
@@ -147,6 +229,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Hyundai Kona Preferred",
+      "vin": "KM8K6CAB4PU936968",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/4b286877925f.html",
+      "year": 2023,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 23900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Buick Envision AVENIR AWD | Panoramic Roof + Premium Luxury",
       "vin": "LRBFZSE40RD075227",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/cd8a1f649c49.html",
@@ -154,7 +247,7 @@
       "make": "Buick",
       "model": "Envision",
       "condition": "used",
-      "price": 37598.0,
+      "price": 36498.0,
       "price_currency": "CAD"
     },
     {
@@ -165,19 +258,17 @@
       "make": "Buick",
       "model": "Envista",
       "condition": "used",
-      "price": 25799.0,
+      "price": 24498.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Blazer RS | V6 AWD | Panoramic Roof | Bose Audio",
-      "vin": "3GNKBKRS2RS123623",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/9a7e39202552.html",
+      "name": "2024 Buick Envista Preferred",
+      "vin": "KL47LAE29RB190026",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/8e17bee18523.html",
       "year": 2024,
-      "make": "Chevrolet",
-      "model": "Blazer",
-      "condition": "used",
-      "price": 37777.0,
-      "price_currency": "CAD"
+      "make": "Buick",
+      "model": "Envista",
+      "condition": "used"
     },
     {
       "name": "2024 Chevrolet Equinox EV RS AWD | Dual-Motor Electric + 21-Inch Wheels",
@@ -224,6 +315,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Chevrolet Trax LS | ONLY 15,743 KM + HEATED SEATS",
+      "vin": "KL77LFE21RC185378",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/bcebedcc23ff.html",
+      "year": 2024,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 22598.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Ford F-150 XLT 4X4 | 3.5L EcoBoost + Ready For Anything",
       "vin": "1FTFW3L85RKE16929",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/8200157161e6.html",
@@ -231,7 +333,18 @@
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 54998.0,
+      "price": 52888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 GMC Acadia Elevation",
+      "vin": "1GKENNKS2RJ225759",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/5b2ad49e54e9.html",
+      "year": 2024,
+      "make": "GMC",
+      "model": "Acadia",
+      "condition": "used",
+      "price": 44998.0,
       "price_currency": "CAD"
     },
     {
@@ -265,28 +378,6 @@
       "model": "Tiguan",
       "condition": "used",
       "price": 27398.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Buick Encore GX SPORT TOURING AWD | 1.3L Turbo + Low KM",
-      "vin": "KL4AMESL7SB212148",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/082b68e57ad7.html",
-      "year": 2025,
-      "make": "Buick",
-      "model": "Encore GX",
-      "condition": "used",
-      "price": 29998.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Chevrolet Silverado 1500 LT Trail Boss | Duramax Diesel | 4WD",
-      "vin": "3GCUKFE88SG345210",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/261247887969.html",
-      "year": 2025,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
-      "condition": "used",
-      "price": 56998.0,
       "price_currency": "CAD"
     },
     {
@@ -332,6 +423,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Chevrolet Trax 1RS | Crimson Metallic + Sunroof + Low KM",
+      "vin": "KL77LGE22SC074172",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/70484229397a.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Trax",
+      "condition": "used",
+      "price": 24998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2025 Mitsubishi Outlander PHEV SEL | AWD Plug-In Hybrid",
       "vin": "JA4T5VA90SZ602883",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/5c0f43b0fe6b.html",
@@ -343,6 +445,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Nissan Kicks Play SV",
+      "vin": "3N1CP5CVXSL494390",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/c959cdf50645.html",
+      "year": 2025,
+      "make": "Nissan",
+      "model": "Kicks",
+      "condition": "used"
+    },
+    {
       "name": "2025 Nissan Rogue SL AWD | Pano Roof | Premium Comfort",
       "vin": "JN8BT3CB0SW175853",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/37600faa3102.html",
@@ -350,7 +461,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 30498.0,
+      "price": 28658.0,
       "price_currency": "CAD"
     },
     {
@@ -647,7 +758,7 @@
       "make": "Chevrolet",
       "model": "Blazer EV",
       "condition": "used",
-      "price": 57888.0,
+      "price": 57777.0,
       "price_currency": "CAD"
     },
     {
@@ -659,17 +770,6 @@
       "model": "Silverado 3500",
       "condition": "used",
       "price": 93777.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Trailblazer AWD RS | Pano Sunroof, Bose Audio, Heated Seats",
-      "vin": "KL79MUSL0TB142347",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/c95b92169fbf.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trailblazer",
-      "condition": "used",
-      "price": 43432.0,
       "price_currency": "CAD"
     },
     {
@@ -1336,7 +1436,7 @@
       "make": "Mazda",
       "model": "CX-5",
       "condition": "used",
-      "price": 45777.0,
+      "price": 43888.0,
       "price_currency": "CAD"
     },
     {
@@ -1380,7 +1480,7 @@
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "used",
-      "price": 36998.0,
+      "price": 34777.0,
       "price_currency": "CAD"
     },
     {
