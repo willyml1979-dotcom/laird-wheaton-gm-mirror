@@ -1,7 +1,7 @@
 {
   "dealership": "Laird Wheaton Gm",
-  "generated_at": "2026-12-10T03:56:53",
-  "vehicle_count": 157,
+  "generated_at": "2026-12-10T18:33:06",
+  "vehicle_count": 165,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -586,17 +586,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Buick Envision ST AWD | Panoramic Roof + HUD + Leather",
-      "vin": "LRBFZPR48TD091433",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/754a6e5624e6.html",
-      "year": 2026,
-      "make": "Buick",
-      "model": "Envision",
-      "condition": "new",
-      "price": 53922.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Buick Envision ST AWD | Leather + Panoramic Roof + HUD",
       "vin": "LRBFZPR46TD115115",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/beea175cf813.html",
@@ -795,28 +784,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Blazer RS AWD | Leather + Panoramic Roof + Premium Audio",
-      "vin": "3GNKBKR4XTS193766",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/33dea11f6f4f.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Blazer",
-      "condition": "new",
-      "price": 57687.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Colorado Trail Boss 4X4 | TurboMax + 20 Inch Wheels",
-      "vin": "1GCPTEEK8T1292315",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/4645cbd5c373.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Colorado",
-      "condition": "new",
-      "price": 54572.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Colorado ZR2 4WD | TurboMax + Technology Package + Sunroof",
       "vin": "1GCPTFEK5T1313823",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/c77aaa28c8c6.html",
@@ -835,7 +802,7 @@
       "make": "Chevrolet",
       "model": "Colorado",
       "condition": "new",
-      "price": 63177.0,
+      "price": 61677.0,
       "price_currency": "CAD"
     },
     {
@@ -894,14 +861,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 1500 LT",
+      "name": "2026 Chevrolet Silverado 1500 LT Z71 4WD | V8 + Multi-Flex Tailgate + 360 Cam",
       "vin": "1GCUKDEDXTZ546495",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/c86b4a449eb9.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 1500",
       "condition": "new",
-      "price": 77747.0,
+      "price": 65747.0,
       "price_currency": "CAD"
     },
     {
@@ -927,6 +894,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Chevrolet Silverado 1500 RST Z71 4X4 | 5.3L V8 + BOSE + LOADED",
+      "vin": "1GCUKEED3TZ558266",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/55dc9476002f.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 72352.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 RST Z71 4X4 | DURAMAX DIESEL, PREMIUM SOUND",
+      "vin": "1GCUKEE85TZ559051",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/0eede541939c.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 73352.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Silverado 1500 LT Trail Boss",
+      "vin": "3GCUKFED4TG522589",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/5d3bd5770957.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": -12000.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Chevrolet Silverado 2500 WT Z71 | Duramax Diesel Power",
       "vin": "1GC5KLEY2TF224968",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/111238a63d5d.html",
@@ -949,34 +949,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Silverado 3500 LT | Duramax Diesel | 975 lb-ft Torque",
-      "vin": "2GC4KTEYXT1225885",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/4571bdfda261.html",
+      "name": "2026 Chevrolet Silverado 3500 High Country",
+      "vin": "2GC4KVEY3T1245486",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/b633c7554115.html",
       "year": 2026,
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "new",
-      "price": -9500.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Silverado 3500 High Country 4X4 | Duramax Diesel + Luxury",
-      "vin": "1GC4KVEY2TF352294",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/f2ea8ff6313a.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado 3500",
-      "condition": "new"
-    },
-    {
-      "name": "2026 Chevrolet Silverado EV Extended Range Trail Boss",
-      "vin": "1GC403ED1TU419633",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/915fa44b7962.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Silverado EV",
-      "condition": "new",
-      "price": 100397.0,
+      "price": 122757.0,
       "price_currency": "CAD"
     },
     {
@@ -1010,6 +990,17 @@
       "model": "Tahoe",
       "condition": "new",
       "price": 121733.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Chevrolet Trailblazer AWD RS | Pano Sunroof, Bose Audio, Heated Seats",
+      "vin": "KL79MUSL0TB142347",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/5705d8b5f13d.html",
+      "year": 2026,
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "condition": "new",
+      "price": 39998.0,
       "price_currency": "CAD"
     },
     {
@@ -1090,28 +1081,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Chevrolet Trax ACTIV | Adaptive Cruise | Heated Seats",
-      "vin": "KL77LKE22TC193036",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/48679bc09e85.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 33947.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Chevrolet Trax 1RS | Turbo, Heated Seats + Remote Start",
-      "vin": "KL77LGE21TC211426",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/0f76cfaa05ba.html",
-      "year": 2026,
-      "make": "Chevrolet",
-      "model": "Trax",
-      "condition": "new",
-      "price": 30867.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Chevrolet Trax LT | Adaptive Cruise + Heated Seats + Remote Start",
       "vin": "KL77LHE2XTC239280",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/7d43506cc8fa.html",
@@ -1189,17 +1158,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Canyon Denali | Black Edition | 4WD | TurboMax | Sunroof",
-      "vin": "1GTP2FEK0T1340785",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/14c3e35afcb5.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Canyon",
-      "condition": "new",
-      "price": 74287.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 GMC Savana 2500 Cargo Van 2500 Cargo Van | 6.6L V8 | Work Ready",
       "vin": "1GTW7AF76T1240622",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/feb49c89cae5.html",
@@ -1209,15 +1167,6 @@
       "condition": "new",
       "price": 58163.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Savana 3500 Cargo Van 3500 | 6.6L V8 + Heavy-Duty Workhorse",
-      "vin": "1GTZ7HF77T1253871",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/92d4e1ba3c55.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Savana",
-      "condition": "new"
     },
     {
       "name": "2026 GMC Sierra 1500 SLT 5.3L V8 4WD | Max Trailering + Leather",
@@ -1239,17 +1188,6 @@
       "model": "Sierra 1500",
       "condition": "new",
       "price": 62113.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 GMC Sierra 1500 Elevation | Duramax Diesel, 4X4, 495 LB-FT Torque",
-      "vin": "3GTUUCE87TG505538",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/bcf9ef8c1d58.html",
-      "year": 2026,
-      "make": "GMC",
-      "model": "Sierra 1500",
-      "condition": "new",
-      "price": 67582.0,
       "price_currency": "CAD"
     },
     {
@@ -1275,26 +1213,90 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 1500 AT4",
-      "vin": "3GTUUEEL7TG424216",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/fae0a1ee400d.html",
+      "name": "2026 GMC Sierra 1500 Pro",
+      "vin": "1GTUUAED3TZ556150",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/09048d49637a.html",
       "year": 2026,
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "new",
-      "price": 84828.0,
+      "price": 73202.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 2500HD Crew Cab AT4X Duramax Turbo Diesel V8, 4X4, Advanced Tech",
-      "vin": "1GT4UZEY4TF340374",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/8de6f4a0e0f7.html",
+      "name": "2026 GMC Sierra 1500 Denali",
+      "vin": "1GTUUGEL0TZ535704",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/d3618e17e479.html",
       "year": 2026,
       "make": "GMC",
-      "model": "Sierra 2500HD",
+      "model": "Sierra 1500",
       "condition": "new",
-      "price": 130572.0,
+      "price": 90553.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 Denali Reserve | 6.2L V8 + Premium Luxury",
+      "vin": "1GTUUGEL1TZ543648",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/7978b700dcf9.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 91252.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 SLT",
+      "vin": "1GTUUDEDXTZ553182",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/3366398e91c7.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 78218.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 Pro X31 4X4 | 5.3L V8 + GRAPHITE EDITION",
+      "vin": "1GTUUAED6TZ556546",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/cf1d890bdd9f.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 74648.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 PRO X31 4X4 | 5.3L V8 + COASTAL DUNE",
+      "vin": "1GTUUAED4TZ558747",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/4277bb5936c3.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 72998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 SLT",
+      "vin": "1GTUUDEDXTZ557264",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/85901db4afeb.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 78218.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 1500 Pro",
+      "vin": "1GTPUAEK0TZ462142",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/8c9c01735bcd.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new"
     },
     {
       "name": "2026 GMC Sierra 3500HD SLT | 4X4 Duramax Luxury Tow Rig",
@@ -1363,14 +1365,47 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 GMC Sierra 3500HD Denali",
+      "name": "2026 GMC Sierra 3500HD Denali 4WD | Duramax Diesel + Leather, Luxury",
       "vin": "1GT4UWEY4TF364012",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/4969b626fb4e.html",
       "year": 2026,
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "new",
-      "price": 120909.0,
+      "price": 127909.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 3500HD Denali",
+      "vin": "1GT4UWEY9TF450545",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/2874181ce88b.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 3500HD",
+      "condition": "new",
+      "price": 122187.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 3500HD Denali",
+      "vin": "1GT4UWEY6TF450485",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/1e12acfa0134.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 3500HD",
+      "condition": "new",
+      "price": 122187.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 GMC Sierra 3500HD Denali",
+      "vin": "1GT4UWEY2TF450564",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/81b9fd2e5133.html",
+      "year": 2026,
+      "make": "GMC",
+      "model": "Sierra 3500HD",
+      "condition": "new",
+      "price": 122187.0,
       "price_currency": "CAD"
     },
     {
@@ -1506,17 +1541,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT EV | 150kW Fast Charging | Adaptive Cruise",
-      "vin": "1G1FY6EV8VF120409",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/53a2c52da63c.html",
-      "year": 2027,
-      "make": "Chevrolet",
-      "model": "Bolt",
-      "condition": "new",
-      "price": 45072.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Chevrolet Bolt RS EV | 150kW Fast Charging | Adaptive Cruise",
       "vin": "1G1FZ6EV5VF121112",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/182c9c321700.html",
@@ -1539,58 +1563,69 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT | Adaptive Cruise + Fast Charge Adapters",
-      "vin": "1G1FY6EV4VF122805",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/c495149bff5f.html",
+      "name": "2027 Chevrolet Bolt RS",
+      "vin": "1G1FZ6EV5VF128383",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/2543f7cbe579.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "new",
-      "price": 43778.0,
+      "price": 43157.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT | All-Electric, Fast Charging Adapters",
-      "vin": "1G1FY6EV9VF121567",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/cfe642b26900.html",
+      "name": "2027 Chevrolet Bolt LT",
+      "vin": "1G1FY6EV8VF128896",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/544d325287d0.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "new",
-      "price": 44113.0,
+      "price": 45007.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT | All-Electric, Fast Charging Adapters",
-      "vin": "1G1FY6EV5VF121548",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/e9c54ac83fbe.html",
+      "name": "2027 Chevrolet Bolt RS",
+      "vin": "1G1FZ6EV7VF118048",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/fcc1102e1019.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "new",
-      "price": 44113.0,
+      "price": 43329.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT ELECTRIC | Heated Comfort + Smart Safety",
-      "vin": "1G1FY6EV4VF108385",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/c6e05f3c32ef.html",
+      "name": "2027 Chevrolet Bolt LT",
+      "vin": "1G1FY6EV1VF110434",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/bf11d4502591.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Bolt",
       "condition": "new",
-      "price": 44078.0,
+      "price": 43808.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Bolt LT | All-Electric + Heated Seats + Fast Charging",
-      "vin": "1G1FY6EV6VF119033",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/1c2881497604.html",
+      "name": "2027 Chevrolet Colorado 4WD Trail Boss",
+      "vin": "1GCPTEEE9V1119254",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/e83c4ecf06f6.html",
       "year": 2027,
       "make": "Chevrolet",
-      "model": "Bolt",
+      "model": "Colorado",
       "condition": "new",
-      "price": 43398.0,
+      "price": 58927.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Colorado 4WD Work Truck",
+      "vin": "1GCPTBEE1V1120056",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/7eb70b450a59.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "new",
+      "price": 52197.0,
       "price_currency": "CAD"
     },
     {
@@ -1605,14 +1640,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Chevrolet Equinox EV LT2 EV | 360 Camera + Heated Seats + Pwr Liftgate",
-      "vin": "3GN7DNRP8VS109071",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/5d182fbd8b6d.html",
+      "name": "2027 Chevrolet Equinox EV LT1 w/PCY",
+      "vin": "3GN7DMRR2VS124533",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/2b43f7f77e24.html",
       "year": 2027,
       "make": "Chevrolet",
       "model": "Equinox EV",
       "condition": "new",
-      "price": 47608.0,
+      "price": 47763.0,
       "price_currency": "CAD"
     },
     {
@@ -1635,6 +1670,28 @@
       "model": "Equinox",
       "condition": "new",
       "price": 51353.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Equinox RS AWD | Radiant Red + Premium Technology",
+      "vin": "3GNAXTEG3VL232892",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/cdeb884eb76e.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "condition": "new",
+      "price": 51452.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Chevrolet Silverado 1500 Trail Boss",
+      "vin": "3GCUKFE89VG119682",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/213800601af8.html",
+      "year": 2027,
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "condition": "new",
+      "price": 86632.0,
       "price_currency": "CAD"
     },
     {
@@ -1682,6 +1739,39 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 GMC Sierra 1500 Elevation 4X4 | 5.7L V8 + PREMIUM TECHNOLOGY",
+      "vin": "3GTUUKEM3VG105910",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/b9a9a91adb1a.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 81607.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Sierra 1500 Denali Ultimate",
+      "vin": "3GTUUMEN9VG106418",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/859e32e9e0ad.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 119893.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 GMC Sierra 1500 AT4X",
+      "vin": "3GTUURE83VG117874",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/ae4f98e2e6ae.html",
+      "year": 2027,
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "condition": "new",
+      "price": 113193.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 GMC Terrain Elevation Premium AWD | 19 Inch Wheels, Turbo",
       "vin": "3GKALUEG3VL175396",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/67dbb1d7cfee.html",
@@ -1704,14 +1794,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 GMC Terrain ELEVATION AWD | Premium Package + 19-Inch Wheels",
-      "vin": "3GKALUEG3VL174247",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/dd30d04ba33a.html",
+      "name": "2027 GMC Yukon Denali Ultimate | Duramax Diesel + Luxury",
+      "vin": "1GKS2EK87VR151329",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/new/494b4c646038.html",
       "year": 2027,
       "make": "GMC",
-      "model": "Terrain",
+      "model": "Yukon",
       "condition": "new",
-      "price": 45553.0,
+      "price": 136353.0,
       "price_currency": "CAD"
     }
   ]
