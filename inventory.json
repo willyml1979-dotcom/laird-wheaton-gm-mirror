@@ -1,7 +1,7 @@
 {
   "dealership": "Laird Wheaton Gm",
-  "generated_at": "2026-12-10T18:33:06",
-  "vehicle_count": 165,
+  "generated_at": "2026-12-11T01:09:23",
+  "vehicle_count": 166,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -116,13 +116,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Lexus NX",
+      "name": "2021 Lexus NX NX 300 AWD | TURBO LUXURY + LOW KM",
       "vin": "JTJAARDZ8M5026334",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/8d7a3c167c77.html",
       "year": 2021,
       "make": "Lexus",
       "model": "NX",
-      "condition": "used"
+      "condition": "used",
+      "price": 29998.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2021 Toyota Tacoma Double Cab Nightshade 4X4 | V6 + Leather + 360 Camera",
@@ -178,17 +180,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 RAM 1500 TRX | 702HP Supercharged V8 | Performance Upgrade",
-      "vin": "1C6SRFU90NN392991",
-      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/393f4e5a3dbe.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "used",
-      "price": 99999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Cadillac XT4 Sport",
       "vin": "1GYFZFR44PF110673",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/182e7a2c1878.html",
@@ -218,6 +209,15 @@
       "condition": "used"
     },
     {
+      "name": "2023 Ford F-150",
+      "vin": "1FTFW1E83PFA73626",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/65b5f0de2a1c.html",
+      "year": 2023,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used"
+    },
+    {
       "name": "2023 GMC Sierra 3500HD Denali 4X4 | 6.6L Diesel | Heavy Duty Luxury",
       "vin": "1GT49WEY9PF106401",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/76e330137f33.html",
@@ -225,7 +225,7 @@
       "make": "GMC",
       "model": "Sierra 3500HD",
       "condition": "used",
-      "price": 78888.0,
+      "price": 74777.0,
       "price_currency": "CAD"
     },
     {
@@ -366,7 +366,7 @@
       "make": "Lincoln",
       "model": "Aviator",
       "condition": "used",
-      "price": 61998.0,
+      "price": 58888.0,
       "price_currency": "CAD"
     },
     {
@@ -387,7 +387,9 @@
       "year": 2025,
       "make": "Chevrolet",
       "model": "Trailblazer",
-      "condition": "used"
+      "condition": "used",
+      "price": 31498.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2025 Chevrolet Trax LT True North Edition | Sunroof, Adaptive Cruise",
@@ -419,7 +421,7 @@
       "make": "Chevrolet",
       "model": "Trax",
       "condition": "used",
-      "price": 24398.0,
+      "price": 23998.0,
       "price_currency": "CAD"
     },
     {
@@ -758,7 +760,7 @@
       "make": "Chevrolet",
       "model": "Silverado 3500",
       "condition": "used",
-      "price": 93777.0,
+      "price": 91888.0,
       "price_currency": "CAD"
     },
     {
@@ -1475,6 +1477,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Mitsubishi RVR ES",
+      "vin": "JA4AHUAU5TU603992",
+      "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/27df3e5e00bf.html",
+      "year": 2026,
+      "make": "Mitsubishi",
+      "model": "RVR",
+      "condition": "used",
+      "price": 25995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Toyota Camry SE Upgrade AWD | Hybrid | Made For Island Drives",
       "vin": "4T1DBADK5TU543818",
       "url": "https://willyml1979-dotcom.github.io/laird-wheaton-gm-mirror/used/ee23168ad26b.html",
@@ -1482,7 +1495,7 @@
       "make": "Toyota",
       "model": "Camry",
       "condition": "used",
-      "price": 41998.0,
+      "price": 40998.0,
       "price_currency": "CAD"
     },
     {
@@ -1493,7 +1506,7 @@
       "make": "Volkswagen",
       "model": "Taos",
       "condition": "used",
-      "price": 32298.0,
+      "price": 30998.0,
       "price_currency": "CAD"
     },
     {
